@@ -1,5 +1,6 @@
 """Application Driver: translates business intent into calls on the app."""
-from movie_booking.models import Movie, Customer          # ADAPT imports
+from movie_booking.movie import Movie             # ADAPT imports
+from movie_booking.customer import Customer       # ADAPT imports
 from movie_booking.booking_system import BookingSystem    # ADAPT imports
 
 
